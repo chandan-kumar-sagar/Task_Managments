@@ -1,0 +1,6 @@
+
+
+#environment
+.env
+.npm/
+node_modules/
